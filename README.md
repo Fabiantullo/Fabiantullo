@@ -4,7 +4,7 @@
 
 ¡Bienvenido a mi perfil! Soy un apasionado por la tecnología en constante formación. Me especializo en el desarrollo de software (**Java/Python**) y la automatización de infraestructura (**DevOps**).
 
-Actualmente, me desempeño en el sector de servicios para **Red Link**, donde he perfeccionado mis habilidades de comunicación, gestión de incidencias y atención al detalle. Mi objetivo es trasladar esa capacidad de resolución de problemas al mundo del desarrollo de software.
+Actualmente, me desempeño en el sector de servicios para **Red Link**, mientras avanzo en la **Tecnicatura Superior en Programación (UTN)**. Esta combinación me permite unir la disciplina del entorno corporativo real con una base académica sólida en algoritmos y arquitectura de software.
 
 ---
 
