@@ -88,7 +88,5 @@ Resolución algorítmica para sistemas de envíos y recaudación.
 
 ### 📫 Contacto
 
-Estoy buscando mi primera oportunidad profesional como Desarrollador o DevOps. Tengo la disciplina del soporte técnico y la pasión por el código.
-
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/fabi%C3%A1n-andr%C3%A9s-tullo-73759a222/)
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:fabiantullorancati@gmail.com)
